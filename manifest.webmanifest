@@ -1,0 +1,33 @@
+{
+  "id": "/statistik-jom-niaga/",
+  "name": "Statistik Jom Niaga!",
+  "short_name": "Statistik",
+  "description": "Statistik pemain Jom Niaga! untuk pembuat game",
+  "lang": "ms",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fffaf0",
+  "theme_color": "#d8322b",
+  "icons": [
+    {
+      "src": "statistik-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "statistik-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "statistik-penuh-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
